@@ -1,0 +1,26 @@
+{
+  "name": "Khmer OCR - Image to Text Converter",
+  "short_name": "KhmerOCR",
+  "description": "Free online OCR tool for extracting text from images. Optimized for Khmer language with support for 100+ languages.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1a1425",
+  "theme_color": "#8B5CF6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "en"
+}
